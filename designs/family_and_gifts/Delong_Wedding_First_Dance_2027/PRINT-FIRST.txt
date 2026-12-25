@@ -1,0 +1,15 @@
+PRINT FIRST — First Dance Wedding Keepsake (Kevin Douglas Delong & Brittany Anne Delong, 01/01/2027)
+
+1. Open Delong_First_Dance_P2S_AMS_PrintPlate.3mf in Bambu Studio.
+   - If Bambu Studio asks to load multi-part assemblies as single objects with multiple parts, click YES.
+2. Select printer: Bambu Lab P2S 0.4 nozzle.
+3. Select process: 0.16mm Optimal @BBL P2S (recommended) or 0.20mm Standard @BBL P2S.
+4. Assign your simple 4-slot AMS colors:
+   - Slot 1 (Pearl Ivory / White PLA): Pedestal_Base + Bride_Wedding_Gown_And_Shirt + Couple_Skin_Heads_And_Arms
+   - Slot 2 (Warm Blonde / Champagne Gold PLA): Bride_Shoulder_Length_Blonde_Hair + Pedestal_Accent_Band + Commemorative_Plaque_Text_And_Frame
+   - Slot 3 (Matte Charcoal / Black PLA): Groom_Suit_Tuxedo + Commemorative_Plaque_Back
+   - Slot 4 (Warm Chestnut Brown PLA): Groom_Short_Brown_Hair
+5. Supports: Enable Tree (auto) with "Support critical regions only" (0.20 mm top Z distance) to cleanly support tiny chin/arm undersides (over 99.2% of the model is self-supporting).
+6. Verify the plaque lies flat (Z = 0..3.0 mm) and both objects fit inside the 256 x 256 x 256 mm P2S plate.
+7. Slice, inspect the preview, and print!
+8. After printing, remove any tiny tree supports, dry-fit the flat Commemorative Plaque into the angled front pedestal recess, and secure with a few tiny dots of CA gel glue.

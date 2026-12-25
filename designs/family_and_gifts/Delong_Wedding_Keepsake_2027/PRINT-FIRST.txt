@@ -1,0 +1,14 @@
+PRINT FIRST — Eternal Embrace Wedding Keepsake (Kevin Douglas Delong & Brittany Ann Delong, 01/01/2027)
+
+1. Open Delong_Wedding_Sculpture_P2S_AMS_PrintPlate.3mf in Bambu Studio.
+   - If Bambu Studio asks to load multi-part assemblies as single objects with multiple parts, click YES.
+2. Select printer: Bambu Lab P2S 0.4 nozzle.
+3. Select process: 0.16mm Optimal @BBL P2S (recommended) or 0.20mm Standard @BBL P2S.
+4. Assign your AMS filament slots to the 3 color groups:
+   - Pearl Ivory / Marble PLA: Pedestal_Base + Ribbon_Left_Kevin
+   - Silk Champagne Gold / Rose Gold PLA: Ribbon_Right_Brittany + Pedestal_Accent_Band + Commemorative_Plaque_Text_And_Frame
+   - Matte Charcoal / Deep Navy PLA: Commemorative_Plaque_Back
+5. Supports: OFF (100% support-free design!).
+6. Verify the plaque lies flat on the plate (Z = 0..3.0 mm) and both assemblies stay inside the 256 x 256 x 256 mm P2S plate.
+7. Slice, check the preview for clean text layers at Z = 2.0..3.0 mm, and print!
+8. After printing, dry-fit the flat Commemorative Plaque into the recessed 29-deg front pocket of the pedestal and secure with a few tiny dots of CA glue.

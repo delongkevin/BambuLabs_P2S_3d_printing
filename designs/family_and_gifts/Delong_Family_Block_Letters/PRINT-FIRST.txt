@@ -1,0 +1,17 @@
+PRINT FIRST — Delong Family 10-Member Keepsake Sculptures (Bambu Lab P2S + 4-Slot AMS)
+
+Choose any of the 3 showstopper designs inside this folder:
+  1. 01_Tree_Of_Life_Medallion/Delong_01_TreeOfLife_P2S_AMS_PrintPlate.3mf
+  2. 02_Heart_Interlocking_Puzzle_Mosaic/Delong_02_Puzzle10_P2S_AMS_PrintPlate.3mf
+  3. 03_Under_One_Roof_Honeycomb/Delong_03_UnderOneRoof_P2S_AMS_PrintPlate.3mf
+
+(Each folder also includes an Upright_Preview.3mf and Hero_Preview.png / Front_Elevation.png for visual review!)
+
+Quick Bambu Studio Steps:
+1. Open your chosen *_P2S_AMS_PrintPlate.3mf in Bambu Studio and click YES to load as a single object with multiple parts.
+2. Select printer: Bambu Lab P2S 0.4 nozzle.
+3. Select process: 0.16mm Optimal @BBL P2S (Arachne wall generator ON).
+4. Keep the model lying FLAT ON ITS BACK (Z = 0..31.8 mm) — prints with ZERO supports and minimal AMS filament swaps!
+5. Assign your 4-slot AMS colors (or customize any group in the Objects tab).
+6. Supports: OFF. Optional: enable "Top surfaces" ironing for a smooth gallery finish on the names and sculpted pet icons.
+7. Print, cool, lift off the build plate, and stand upright on the flat 28 mm deep DELONG FAMILY plinth!

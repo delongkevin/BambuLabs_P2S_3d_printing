@@ -1,0 +1,20 @@
+PRINT GUIDE — Melpolder Family — Abstract Wave & Name Bars (Keychain Edition)
+=====================================================================
+File:           Melpolder_Concept03_WaveBars_Keychain_P2S_AMS.3mf
+Keychain Size:  69.1 x 60.6 x 5.2 mm (includes Ø 4.8 mm keyring eyelet)
+Est. Material:  ~10.8 g PLA (single keychain, 15% infill)
+Est. P2S Time:  ~28-36 min (4-color AMS, 0.20mm) | ~12 min (2-color)
+
+RECOMMENDED BAMBU LAB P2S SETTINGS (FAST & CRISP < 1 HOUR):
+1. Open Melpolder_Concept03_WaveBars_Keychain_P2S_AMS.3mf in Bambu Studio (click YES to load as single multi-part object).
+2. Printer: Bambu Lab P2S 0.4 nozzle (0.2 nozzle also works for ultra-fine detail).
+3. Layer Height: 0.20mm Standard @BBL P2S (fastest, ~25-45 min) or 0.16mm Optimal.
+4. Wall Generator: Arachne (IMPORTANT — keeps small lettering & pet icons razor-sharp!).
+5. Walls: 2-3 walls | Infill: 15% Gyroid | Supports: OFF (0 deg flat back).
+6. Optional Tip — BATCH PRINTING FOR FAMILY GIFTS:
+   Right-click the keychain -> Clone -> set 4 to 8 copies on ONE plate!
+   Because AMS color swaps are shared across the entire plate, printing 6 keychains
+   together drops the time to ~12-16 minutes per keychain and cuts purge waste by 80%!
+7. Optional Speed Tip — 2-Color Print (~14 min single keychain):
+   Assign one base color to all backing/tiles and one highlight color to all raised
+   text/accents for just 1-2 AMS color swaps!

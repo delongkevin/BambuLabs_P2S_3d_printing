@@ -1,0 +1,15 @@
+PRINT FIRST — Melpolder Family Interlocking Block-Letter Sculpture (Brad, Paras, Banoo & Hank)
+
+1. Open Melpolder_Family_P2S_AMS_PrintPlate.3mf in Bambu Studio.
+   - When Bambu Studio asks to load the file as a single object with multiple parts, click YES.
+2. Select printer: Bambu Lab P2S 0.4 nozzle.
+3. Select process: 0.16mm Optimal @BBL P2S (or 0.20mm Standard @BBL P2S).
+4. Keep the model lying FLAT ON ITS BACK (Z = 0..31.8 mm) — this prints with ZERO supports and crisp ironed front faces!
+5. Assign your 4-slot AMS colors (or customize each name individually in the Objects tab):
+   - Slot 1 (Matte Charcoal / Slate Black PLA): Melpolder_Base_Plinth + Letter_Block_Tiles
+   - Slot 2 (Pearl Ivory / Matte White PLA): Name_Letters_Brad + Name_Letters_Paras + Name_Letters_Banoo + Name_Letters_Hank
+   - Slot 3 (Silk Champagne Gold / Bronze PLA): Keystone_Lock_Letters_B_A_A + Title_Melpolder_Block_Letters + Plinth_Accent_Trim_And_Family + Abstract_Ribbon_Accent
+   - Slot 4 (Deep Slate Navy PLA): Abstract_Interlocking_Frame
+6. Supports: OFF (100% self-supported, 0.00 deg overhangs).
+7. Optional: Enable "Top surfaces" ironing for a smooth gallery finish on the block letters.
+8. Slice, print, let cool, lift off the plate, and stand it upright on its flat MELPOLDER FAMILY base!
