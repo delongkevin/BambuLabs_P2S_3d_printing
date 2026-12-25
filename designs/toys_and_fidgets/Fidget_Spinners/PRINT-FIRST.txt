@@ -1,0 +1,12 @@
+Start here for review:
+
+1. Open Combo_Spinner_Preview.png for the assembled concept.
+2. Import STL\combo_Body.stl and STL\combo_Parts.stl together.
+3. The body needs one 608 bearing (22 x 8 x 7 mm).
+4. PETG is recommended for all moving controls.
+
+The four sets are:
+- combo: one knob, one rocker/toggle, one push button
+- knob: three rotary knobs
+- switch: three rocker/toggles
+- button: three compliant push buttons

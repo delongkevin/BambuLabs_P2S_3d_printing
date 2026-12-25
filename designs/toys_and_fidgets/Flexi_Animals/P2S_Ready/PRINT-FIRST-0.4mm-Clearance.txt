@@ -1,0 +1,42 @@
+FIVE FLEXI ANIMALS - 0.4 MM CLEARANCE REDESIGN
+
+Project:
+Five_Flexi_Animals_0.4mm_Clearance_P2S_0.4nozzle_PLA.3mf
+
+This supersedes the earlier 90% five-animal project for articulation quality.
+The dog, snake, panda, dolphin, and cat remain separate 100% objects on one
+Bambu Lab P2S plate.
+
+REDESIGN
+
+- Every sampled flex gap is at least 0.402 mm in the source geometry.
+- Only joints that were below 0.402 mm were widened; normal 0.42 mm joints were
+  left unchanged.
+- The original full silhouette and flex-region support blockers were retained.
+- All five support blockers were widened with the same geometry mapping.
+- Overall object bounds are X 7.244-241.849 mm and Y 27.232-253.676 mm.
+
+PRINT PROFILE
+
+- Bambu Lab P2S 0.4 nozzle
+- Textured PEI plate
+- Bambu PLA Basic
+- 0.20 mm standard layers
+- Two walls
+- 15% grid infill
+- Tree supports enabled
+- Five P2S flex-region support blockers enabled
+
+BEFORE PRINTING
+
+Open the project in Bambu Studio, confirm the five-animal plate is visible,
+then use Slice Plate and review the generated first layer and flex gaps. Export
+the freshly sliced P2S G-code; do not reuse the earlier 90% G-code.
+
+AFTER PRINTING
+
+Let the plate cool completely. Remove tree supports before freeing movement.
+If any joint remains joined by a strand, carefully trim the strand rather than
+forcing the toy. Inspect ears, fins, tails, heads, and every joint for sharp
+edges or weak sections. This redesign is not a physical motion test or a
+child-safety certification.

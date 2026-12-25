@@ -1,0 +1,54 @@
+CLASS OF 20 - FULL-SIZE FLEXI TOYS FOR BAMBU LAB P2S
+
+PRINT THIS PLATE FOUR TIMES
+
+Each print produces five full-size articulated toys:
+- 1 dog
+- 1 snake
+- 1 panda
+- 1 dolphin
+- 1 cat
+
+Four copies produce 20 toys. Twenty full-size toys cannot fit safely on one
+256 x 256 mm P2S plate, so the project is packaged as one five-toy plate to
+repeat four times. The obsolete 20-miniature plate was not used.
+
+READY-TO-PRINT FILE
+
+Class20_Five_Flexi_Toys_x4_P2S_0.4nozzle_0.2mm_PETG.gcode.3mf
+
+Use this package in Bambu Studio/Bambu Handy and print all objects four times
+on separate runs. Do not scale the plate or individual toys.
+
+EDITABLE PROJECT
+
+Class20_Five_Flexi_Toys_x4_P2S_0.4nozzle_0.2mm_PETG.3mf
+
+If this project is edited or a different PETG spool is selected, slice it again
+before exporting and printing. Do not convert or reuse G-code for another
+printer.
+
+VERIFIED PRINT PROFILE
+
+- Printer: Bambu Lab P2S
+- Profile: Bambu Lab P2S 0.4 nozzle
+- Material: PETG
+- Layer height: 0.20 mm
+- Nozzle: 245 C
+- Textured PEI bed: 70 C
+- Plate estimated time: 18 h 53 m
+- Plate estimated filament: 273.87 g
+- Total for four plates: about 1.10 kg
+- Cold-extrusion protection and normal P2S shutdown behavior retained
+
+Allow roughly 1.2 kg of PETG for four plates, including purge and retries.
+Inspect the generated preview before printing and confirm the P2S, 0.4 mm
+nozzle, PETG spool, and clean Textured PEI plate.
+
+AFTER PRINTING
+
+Let the Textured PEI plate cool completely. Remove tree supports carefully and
+gently free each articulated joint. Trim a remaining strand instead of forcing
+a fused section. Inspect every ear, fin, tail, head, rib, and joint for sharp
+edges or weak sections before distribution. This project is not a
+child-safety or small-parts certification.

@@ -1,0 +1,64 @@
+FULL-SIZE FLEXI ANIMALS - BAMBU LAB P2S
+
+PETG G-CODE IS READY
+
+Use the five PETG individual folders:
+  Dog\PETG\
+  Snake\PETG\
+  Panda\PETG\
+  Dolphin\PETG\
+  Cat\PETG\
+
+Each animal is one full-size 100% object, centered on the P2S bed. The geometry
+uses the redesigned 0.402 mm minimum flex clearance from the source audit.
+The old 50% individual projects are superseded and should not be used.
+
+For a 20-animal batch, use:
+  20-Count-Batch\PETG\
+  05_Full-Size_Flexi_Animals_Stable_P2S_0.4nozzle_0.2mm_PETG.gcode.3mf
+  05_Full-Size_Flexi_Animals_Stable_P2S_0.4nozzle_0.2mm_PETG.gcode
+
+That plate contains one full-size dog, snake, panda, dolphin, and cat. Repeat
+that five-animal plate four times for 20 total. This intentionally replaces the
+failed 20-miniature plate: a single P2S plate cannot contain 20 full-size
+animals without shrinking the mechanisms below their useful clearance.
+
+VERIFIED PRINT PROFILE
+
+- Printer: Bambu Lab P2S
+- Nozzle: Bambu Lab P2S 0.4 nozzle
+- Material: PETG
+- Nozzle temperature: 245 C
+- Textured PEI bed: 70 C
+- Layer height: 0.20 mm
+- Walls: 3
+- Top/bottom shells: 5
+- Infill: 20% gyroid
+- Outer/inner/infill speed: 40/60/80 mm/s
+- First-layer speed: 15 mm/s
+- Individual-animal outer brim: 5 mm
+- Five-animal plate outer brim: 2 mm
+- Tree supports and flex-region support blockers retained
+- No cold-extrusion disable command
+- Normal hotend and bed shutdown commands retained
+
+Batch plate estimate: about 18 hours 54 minutes and 273.87 g per five-animal
+plate. Four plates require roughly 1.10 kg of PETG plus spool margin.
+
+The individual and batch G-code were generated from fresh Bambu Studio slices.
+Final model bounds remain inside 256 x 256 mm with room for the brims. Open the
+G-code preview before printing and verify the loaded PETG and 0.4 mm nozzle.
+
+AFTER PRINTING
+
+Let the textured PEI plate cool completely. Remove supports carefully, then
+gently free each joint. Trim a remaining strand; do not force a fused flex
+section. The plate has five full-size animals, not twenty miniature animals.
+Inspect ears, fins, tails, heads, ribs, and support scars for sharp or weak
+parts.
+
+PLA+ fallback projects are included beside the PETG projects, but they are
+editable unsliced projects. Re-slice them for the exact PLA+ spool used before
+printing; do not use PETG G-code with PLA+.
+
+No physical flex-movement or child-safety certification was performed.

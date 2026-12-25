@@ -1,0 +1,11 @@
+P2S FLEX-TOY REDESIGN AUDIT
+Target articulation clearance: 0.4 mm minimum
+Applied only to source joints below 0.402 mm; 0.402 mm includes 0.002 mm tolerance.
+
+FlexToy_Dog.3mf: 32 flex gaps, 5 widened; minimum 0.292 -> 0.402 mm; length 155.513 -> 155.831 mm
+FlexToy_Snake.3mf: 35 flex gaps, 2 widened; minimum 0.315 -> 0.402 mm; length 215.492 -> 215.620 mm
+FlexiToy_Panda.3mf: 25 flex gaps, 5 widened; minimum 0.292 -> 0.402 mm; length 124.999 -> 125.317 mm
+FlexiToy_Dolphin.3mf: 21 flex gaps, 2 widened; minimum 0.315 -> 0.402 mm; length 136.401 -> 136.529 mm
+FlexiToy_cat.3mf: 17 flex gaps, 5 widened; minimum 0.292 -> 0.402 mm; length 99.998 -> 100.317 mm
+
+Geometry is 100% scale with original flex-region support blockers widened by the same mapping.

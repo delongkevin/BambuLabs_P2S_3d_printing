@@ -1,0 +1,59 @@
+OBSOLETE - DO NOT PRINT THE 50% TWENTY-ANIMAL PLATE
+
+The plate documented below is the failed 50% miniature layout. It is retained
+only as history and is too small/fragile for the requested PETG result.
+
+Use:
+Full-Size-Stable\PRINT-FIRST.txt
+Full-Size-Stable\20-Count-Batch\PETG\
+
+The replacement is one full-size five-animal plate repeated four times.
+
+OLD TWENTY FLEXI ANIMALS - 50% SLICED P2S JOB
+
+Editable project:
+20_Flexi_Animals_50pct_0.4mm_Clearance_P2S_0.4nozzle_0.2mm_PLA.3mf
+
+Sliced package:
+20_Flexi_Animals_50pct_0.4mm_Clearance_P2S_0.4nozzle_0.2mm_PLA.gcode.3mf
+
+Standalone G-code:
+20_Flexi_Animals_50pct_0.4mm_Clearance_P2S_0.4nozzle_0.2mm_PLA.gcode
+
+CONTENTS
+
+Four copies each of the dog, snake, panda, dolphin, and cat, for 20 animals.
+All animals are 50% size, but each articulated gap was redesigned to a
+0.402 mm minimum after scaling. This is not simply a 50% copy of the old
+0.3 mm-clearance geometry.
+
+CONNECTED PRINTER / PROFILE
+
+- Bambu Lab P2S
+- Bambu Lab P2S 0.4 nozzle
+- Bambu PLA Basic
+- 0.20 mm layer height
+- Textured PEI plate
+- Tree supports
+- 15% grid infill
+- 220 C nozzle, 55 C bed
+
+SLICE RESULT
+
+- Model time: 8 hours 36 minutes 14 seconds
+- Total estimated time: 8 hours 43 minutes 16 seconds
+- Bambu Studio filament estimate: 151.98 g
+- Actual G-code bounds: X 5.042-243.253, Y 1.002-250.920,
+  Z 1.0-28.8 mm
+- No M302 S0 cold-extrusion-disable command
+- Normal hotend and bed shutdown commands are present
+
+The slice completed successfully in Bambu Studio. The print was not started.
+The printer is idle and its bed was clear at the time of slicing.
+
+AFTER PRINTING
+
+Let the plate cool fully. Remove tree support before gently freeing each
+joint. Do not force fused sections. Inspect every small head, fin, ear, tail,
+and rib for sharp remnants or weak detachable parts. This physical toy
+project is not a child-safety certification.
