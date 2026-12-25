@@ -1,0 +1,138 @@
+[
+  {
+    "folder": "01_Merry_Christmas_Abstract_Relief",
+    "stem": "merry_christmas_abstract_relief",
+    "title": "Abstract Merry Christmas Starburst Plaque",
+    "size_mm": [
+      176.0,
+      126.0,
+      12.0
+    ],
+    "layers": 60,
+    "filament_g": 31.3,
+    "est_min": 41,
+    "colors": [
+      "Festive_Red",
+      "Metallic_Gold",
+      "Pine_Green",
+      "Snow_White"
+    ],
+    "vertices": 938,
+    "triangles": 1624,
+    "supports": "None (prints flat with separate snap-in display feet)"
+  },
+  {
+    "folder": "02_Santa_Claus_Figurine",
+    "stem": "santa_claus_figurine",
+    "title": "Festive Santa Claus Tabletop Figurine",
+    "size_mm": [
+      65.2,
+      65.2,
+      117.4
+    ],
+    "layers": 587,
+    "filament_g": 37.6,
+    "est_min": 44,
+    "colors": [
+      "Snow_White",
+      "Coal_Black",
+      "Festive_Red",
+      "Warm_Peach",
+      "Metallic_Gold"
+    ],
+    "vertices": 9788,
+    "triangles": 19420,
+    "supports": "None / Optional organic tree support under drooping hat tip"
+  },
+  {
+    "folder": "03_Layered_Christmas_Tree",
+    "stem": "layered_christmas_tree",
+    "title": "Spiral-Faceted Layered Christmas Tree with Star Topper",
+    "size_mm": [
+      88.6,
+      88.6,
+      142.5
+    ],
+    "layers": 713,
+    "filament_g": 49.2,
+    "est_min": 55,
+    "colors": [
+      "Snow_White",
+      "Warm_Brown",
+      "Pine_Green",
+      "Festive_Red",
+      "Metallic_Gold"
+    ],
+    "vertices": 14746,
+    "triangles": 29104,
+    "supports": "None (all 6 bough tiers use 45-degree self-supporting underside bevels)"
+  },
+  {
+    "folder": "04_Nordic_Reindeer_Standee",
+    "stem": "nordic_reindeer_standee",
+    "title": "Nordic Geometric Prancing Reindeer & Snowdrift Stand",
+    "size_mm": [
+      110.3,
+      196.2,
+      12.0
+    ],
+    "layers": 60,
+    "filament_g": 21.9,
+    "est_min": 28,
+    "colors": [
+      "Warm_Brown",
+      "Metallic_Gold",
+      "Festive_Red",
+      "Coal_Black",
+      "Snow_White"
+    ],
+    "vertices": 1098,
+    "triangles": 2108,
+    "supports": "None (prints flat for maximum antler strength; slides into slotted snow base)"
+  },
+  {
+    "folder": "05_Abstract_Snowflake_Ornament",
+    "stem": "abstract_snowflake_ornament",
+    "title": "Abstract 6-Fold Mandala Snowflake Ornament",
+    "size_mm": [
+      108.0,
+      120.5,
+      8.2
+    ],
+    "layers": 41,
+    "filament_g": 12.9,
+    "est_min": 20,
+    "colors": [
+      "Ice_Blue",
+      "Snow_White",
+      "Metallic_Gold"
+    ],
+    "vertices": 1120,
+    "triangles": 2012,
+    "supports": "None (prints flat with integrated hanging bail)"
+  },
+  {
+    "folder": "06_Jolly_Snowman_Figurine",
+    "stem": "jolly_snowman_figurine",
+    "title": "Jolly Snowman Holiday Cheer Figurine",
+    "size_mm": [
+      64.5,
+      58.0,
+      114.2
+    ],
+    "layers": 571,
+    "filament_g": 36.6,
+    "est_min": 40,
+    "colors": [
+      "Snow_White",
+      "Festive_Red",
+      "Carrot_Orange",
+      "Coal_Black",
+      "Warm_Brown",
+      "Metallic_Gold"
+    ],
+    "vertices": 4664,
+    "triangles": 9236,
+    "supports": "None (self-supporting snowballs, draped scarf, and angled twig arms)"
+  }
+]

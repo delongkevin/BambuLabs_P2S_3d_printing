@@ -1,0 +1,26 @@
+# macOS / OS metadata
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+
+# Python bytecode & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Editor / IDE settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Bambu Studio / CAD temporary & backup files
+*.bak
+*.tmp
+*.autosave
+*.3mf.bak
+*.fcstd1
+*.FCBak

@@ -1,0 +1,16 @@
+# Binary 3D models and preview assets
+*.3mf binary
+*.stl binary
+*.step binary
+*.stp binary
+*.obj binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+
+# Text-based source, configs, and G-code
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.gcode text eol=lf

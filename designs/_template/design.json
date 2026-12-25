@@ -1,0 +1,15 @@
+{
+  "folder": "00_Example_Design",
+  "stem": "example_design",
+  "title": "Example 3D Print Design",
+  "size_mm": [100.0, 100.0, 50.0],
+  "layers": 250,
+  "filament_g": 25.0,
+  "est_min": 35,
+  "material": "PLA",
+  "nozzle_mm": 0.4,
+  "layer_height_mm": 0.2,
+  "colors": ["Snow_White"],
+  "supports": "None",
+  "notes": "Add any assembly, orientation, or print tips here."
+}
