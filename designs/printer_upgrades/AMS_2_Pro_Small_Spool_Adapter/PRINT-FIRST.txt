@@ -1,0 +1,19 @@
+PRINT FIRST — Bambu Lab AMS 2 Pro Universal Small Spool Adapter (200g / 250g / 500g)
+
+1. Print BOTH plates on your Bambu Lab P2S (0.4 nozzle):
+   - Plate 1: Plate_1_MainWheel_SmallCones_LockNut_P2S.3mf
+   - Plate 2: Plate_2_OuterWheel_StdCones_P2S.3mf
+   (All parts can be printed in a single color PETG/ABS/ASA — no AMS color changes needed!)
+
+2. RECOMMENDED MATERIAL & STRENGTH SETTINGS:
+   - Filament: PETG, ABS, or ASA (strongly recommended because AMS 2 Pro active drying heats up to 65°C; PLA is OK only if you do NOT use active drying above 45°C).
+   - Layer Height: 0.16mm Optimal @BBL P2S (for super smooth printed threads!)
+   - Walls: 4 walls (important for strong spindle & threads!)
+   - Infill: 25% Gyroid
+   - Supports: OFF (zero supports needed!)
+
+3. HOW TO USE (10 SECONDS):
+   - Thread Cone A onto the Main Wheel spindle (use Small-Bore cones for 20-38mm holes like Amolen 200g, or Standard-Bore cones for 36-58mm holes like Sunlu/eSun 250g-500g).
+   - Drop your small spool onto Cone A, then thread Cone B down snugly until the spool is centered and locked (zero slip when twisted).
+   - Drop Outer Wheel B onto the hex key at the top of the spindle until it seats on the hard-stop shoulder (locks outer width at exact 64.0 mm).
+   - Spin on the Flush End Lock-Nut inside the counterbore and drop into any AMS 2 Pro slot!

@@ -1,0 +1,66 @@
+PROJECTOR POLE MOUNT - BAMBU LAB P2S 0.4 MM PLA PROTOTYPE
+
+IMPORTANT
+This is an untested, unrated printed mount. It is not a certified overhead
+projector mount. Do not print and install it over a person, occupied bed, or
+valuable equipment. PLA may soften, creep, or deform near heat and sunlight.
+Use an independent rated safety tether and a rated commercial mount for an
+overhead installation.
+
+PRINT ORDER
+1. 01_Fit_Test_P2S_0.4_PLA.gcode.3mf
+   Print first. Verify pole collar fit, rail/socket fit, pin fit, and splice
+   clearances before committing to the production plates.
+2. 02_Rails_Upper_P2S_0.4_PLA.gcode.3mf
+   Prints two upper rails.
+3. 03_Rails_Lower_and_Splice_P2S_0.4_PLA.gcode.3mf
+   Prints two lower rails and four splice plates.
+4. 04_Tray_P2S_0.4_PLA.gcode.3mf
+   Prints one tray.
+5. 05_Pins_P2S_0.4_PLA.gcode.3mf
+   Prints two height pins.
+6. 06_Pin_Retainers_P2S_0.4_PLA.gcode.3mf
+   Prints four small headed pins sized for the height pins' 3 mm tip holes.
+
+SPLICE HARDWARE
+Each rail splice uses TWO 6 mm printed plates, one on each side of the butt
+joint. Each joint needs four M4 x 35-40 mm bolts, eight large-area washers,
+and four M4 locknuts. Two rails require eight bolts, sixteen washers, and
+eight locknuts total. Confirm actual stack height and thread engagement:
+two 6 mm plates + 16 mm rail + washers require more than 28 mm.
+
+Do not substitute smooth printed pins for the M4 splice bolts. Tighten hardware
+without crushing the printed plates. Use locknuts or an appropriate positive
+locking method. Recheck every fastener before and after a floor-level dummy
+load test.
+
+FIT AND ASSEMBLY CHECKS
+- Closed pole collar requires pole-end access and is for a nominal 44.45 mm /
+  1.75 inch pole.
+- Parts must slide freely without hammering, forcing, or enlarging working holes.
+- Align the two rails and use the same height setting on both sides.
+- Use positive retainers through both height-pin tips.
+- The four printed headed pins are fit pieces, not positive-locking cotters.
+  Do not rely on them as the sole overhead retention; use suitable positive
+  retainers and an independent rated safety tether.
+- Remove the projector before adjusting height or moving the pole.
+- Add lateral restraint/end stops and a separate rated safety tether.
+- Follow the projector manufacturer's ventilation clearance requirements.
+
+P2S PROCESS VERIFICATION
+All jobs identify Bambu Lab P2S with a 0.4 mm nozzle and Bambu PLA Basic.
+Rail jobs: 5 walls, 35% gyroid, 0.2 mm layers.
+Tray: 4 walls, 30% gyroid, 0.2 mm layers.
+Pins: 5 walls, 100% infill, 0.2 mm layers.
+Retainers: 5 walls, 100% infill, 0.2 mm layers; auto brim, 5 mm width.
+No supports. No cold-extrusion-disable command.
+
+Generated model estimates:
+Fit test: 23m 59s / 12.94 g
+Upper rails: 3h 22m 26s / 101.11 g
+Lower rails + splice plates: 3h 27m 27s / 99.59 g
+Tray: 2h 50m 25s / 94.82 g
+Pins: 6m 38s / 2.83 g
+Retainers: 1m 20s model time / 8m 22s total / 0.26 g
+
+These are slicer estimates, not physical test results.

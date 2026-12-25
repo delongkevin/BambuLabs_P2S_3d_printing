@@ -22,5 +22,7 @@ venv/
 *.tmp
 *.autosave
 *.3mf.bak
+*.gcode.3mf
 *.fcstd1
 *.FCBak
+*.code-workspace
